@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>建筑考研 · 首页原型</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaded4;color:#392921;font:14px/1.45 "Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid #873722;outline-offset:3px}.phone{--soft-orange:linear-gradient(120deg,#fff3e9,#fbe2d2);width:min(100%,414px);margin:auto;background:#fff6eb;min-height:100dvh;position:relative;box-shadow:0 0 48px #4b24151a}.top{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 19px;font-weight:700}.capsule{border:1px solid #e8ddd0;border-radius:30px;background:#fffaf5;padding:4px 11px;letter-spacing:2px}main{padding:0 17px 94px}.hero{height:118px;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(112deg,#ffb99a,#f19878 60%,#e18568);padding:13px 17px;color:#482218;touch-action:pan-y}.hero p{margin:0;font-size:11px}.hero h1{margin:2px 0;font-size:23px;letter-spacing:.04em}.hero>div:first-child{position:relative;z-index:1;pointer-events:none}.drawing{position:absolute;right:4px;bottom:-6px;width:135px;height:110px;opacity:.48;color:#fff6e9}.dots{position:absolute;bottom:5px;left:13px;display:flex;gap:1px}.dots button{border:0;background:none;padding:5px;display:grid;place-items:center}.dots i{background:#72311a66;width:6px;height:6px;border-radius:9px}.dots button[aria-current=true] i{width:15px;background:#662d1b}.search{margin-top:12px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #bdb4ae;border-radius:30px;padding:0 13px;height:40px;color:#8a7468}.search input{width:100%;border:0;background:none;color:#392921;font-size:13px}.search input::placeholder{color:#81746e}.quote{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;margin:10px 0 13px;padding:4px 0;color:#886050;font:13px/1.4 "Songti SC","SimSun",serif}.quote-art{flex:1 1 30px;min-width:16px;max-width:55px;height:25px;fill:none;stroke:#ad7964;stroke-width:1.1;opacity:.65}.quote-art:last-child{transform:scaleX(-1)}.grid{display:grid;grid-template-columns:1fr .95fr;gap:10px}.sub{aspect-ratio:5/6;background:linear-gradient(145deg,#f19e81,#cc684b);color:#341b13;border-radius:16px;padding:11px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}.subheader{display:flex;justify-content:space-between;gap:3px;align-items:center}.subheader span:first-child{font-weight:700}.sub a{font-size:11px;color:inherit}.sub h2{font-size:clamp(15px,4.7vw,21px);margin:3px 0 5px;letter-spacing:-.04em}.badge{display:inline-block;background:#ffdb6d;border-radius:20px;padding:2px 7px;font-size:11px;font-weight:700}.benefits{font-size:11px;margin:4px 0}.quota{border-top:1px solid #73362344;padding-top:6px;font-size:11px;line-height:1.55}.quota p{margin:3px 0 0}.right{display:grid;grid-template-rows:2fr 3fr;gap:9px}.card{border:1px solid #f0e0d5;background:#fffdf9;border-radius:16px}.stats{display:grid;grid-template-columns:1fr 1fr;position:relative;align-items:center;text-align:center;padding:6px 2px}.stats:after{content:"";position:absolute;left:50%;top:17%;bottom:17%;width:1px;background:#ded9d5}.stats span{font-size:10px;display:block}.stats strong{font-size:23px;color:#ad472c}.stats small{margin-left:2px}.practice,.quick{background:var(--soft-orange)}.practice{padding:10px 11px;text-align:left;color:inherit;width:100%}.practice strong{font-size:16px}.practice span{display:block;font-size:11px;margin-top:5px;color:#74594d}.practice b{color:#ad472c;font-size:11px;display:block;margin-top:5px}.quick,.nav{display:grid;align-items:center;text-align:center}.quick{grid-template-columns:repeat(4,1fr);margin-top:12px;padding:9px 0}.quick button,.nav button{background:none;border:0;color:inherit;padding:0;display:grid;justify-items:center;gap:4px;font-size:11px}.quick i{display:grid;place-items:center;width:33px;height:33px;border-radius:11px;background:#fce9dc;color:#ad472c}.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.nav{grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,414px);min-height:63px;padding:7px 12px max(7px,env(safe-area-inset-bottom));background:#fffaf4;box-shadow:0 -3px 15px #5f382111;border-top:1px solid #f0e1d4}.nav button{color:#786960}.nav .active{color:#a63d22;font-weight:700}.nav .active i{background:#fae0d1;border-radius:12px;padding:4px 10px;display:flex}.schools h2{font-size:16px;margin:15px 0 8px;display:flex;justify-content:space-between}.schools h2 span{font-weight:400;font-size:12px;color:#766258}.school{padding:12px}.school p{margin:4px 0;color:#766258;font-size:12px}dialog{width:min(88vw,350px);border:1px solid #f0e0d5;border-radius:18px;background:#fffaf4;color:inherit;padding:18px}dialog::backdrop{background:#40251e66}dialog button{border:0;border-radius:10px;background:#f7d9c7;padding:7px 14px;color:#563326}
+.sub{justify-content:flex-start;gap:5px}.subheader{flex-wrap:wrap}.subheader .badge{white-space:nowrap;font-weight:700}.sub h2,.sub .benefits{margin:0}.chance{align-self:flex-start;color:#341b13;font-weight:700;font-size:12px;text-decoration:none;border-bottom:1px solid #73362366}.scores{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));column-gap:6px;font-size:10px;line-height:1.45}.sub .quota{margin-top:auto}.school{padding:13px}.school-head{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.school-head h3{font-size:16px;margin:0}.school-mark,.hot,.school-tags li{background:#fbefdf;color:#a24b32;border-radius:9px}.school-mark{display:grid;place-items:center;width:34px;height:36px;font-weight:700;font-size:17px}.hot,.school-tags li{padding:3px 7px;font-size:11px}.school-primary,.school-secondary{border:1px solid transparent;border-radius:12px;padding:8px 6px;font-weight:700;font-size:12px}.school-primary{color:#fff;background:linear-gradient(115deg,#bf654a,#a4472e)}.school-ai{margin-left:auto;padding-inline:9px}.school .school-description{margin:8px 0}.school-tags{list-style:none;padding:0;margin:0;display:flex;gap:5px}.school-stats{position:relative;display:grid;grid-template-columns:1fr 1fr;text-align:center;align-items:center;padding:11px 0;color:#766258;font-size:11px}.school-stats div{display:grid;gap:3px}.school-stats strong{font-size:17px;color:#392921}.school-stats:after{content:"";position:absolute;left:50%;top:32%;bottom:32%;width:1px;background:#efdfd4}.school-actions{display:grid;grid-template-columns:1.15fr 1fr;gap:7px;border-top:1px solid #efdfd4;padding-top:10px}.school-secondary{border-color:#e9bca7;background:#fff8f1;color:#984b33}@media(max-width:350px){.scores{grid-template-columns:1fr 1fr}.scores span{overflow-wrap:anywhere}.school-head{gap:4px}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="5.5"/><path d="m14 14 5 5"/></symbol>
+<symbol id="error" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+<symbol id="ai" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11c0 5-5 8-11 7l-5 3 1-5c-2-1-3-3-3-5 0-4 4-7 9-7s9 3 9 7Z"/><path d="M8 11h.1m4 0h.1m4 0h.1"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8m-16-2v12h14V9m-9 12v-7h4v7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6v15m0-15C8 3 4 4 3 5v14c3-1 6-1 9 2 3-3 6-3 9-2V5c-1-1-5-2-9 1Z"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></symbol>
+</svg>
+<div class="phone">
+<header class="top"><span>建筑考研</span><span class="capsule" aria-label="小程序胶囊示意">••• │ ⦿</span></header>
+<main>
+<section class="hero" aria-label="课程宣传轮播">
+<div aria-live="polite"><p>建筑考研课程</p><h1 id="course">建筑快题强化课</h1><p id="description">审题、构思到图面表达</p></div>
+<svg class="drawing" viewBox="0 0 140 110" fill="none" stroke="currentColor" aria-hidden="true"><path d="M9 99V57l37-16v58m0-58 30 11v47m-8-51V29l35-18v88m0-88 28 18v70M9 99h125M19 60v34m9-38v38m9-42v42m43-59v60m11-67v67m21-72v72m10-65v65M13 74l32-13m-32 27 32-13m30-30 27-13m-27 29 27-13m-27 29 27-13"/><path d="M3 103h136M103 7v100" stroke-dasharray="3 4"/></svg>
+<div class="dots" aria-label="切换课程"><button aria-label="建筑快题强化课" aria-current="true"><i></i></button><button aria-label="建筑史专题课" aria-current="false"><i></i></button><button aria-label="历年真题精讲" aria-current="false"><i></i></button></div>
+</section>
+<form class="search"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input aria-label="搜索院校、题目、知识点" placeholder="搜索院校、题目、知识点"></form>
+<p class="quote"><svg class="quote-art" viewBox="0 0 55 25" aria-hidden="true"><path d="M1 21h53M5 21V10l9-5 9 5v11M9 21v-8h10v8M24 21V13h10v8m3 0h13"/></svg><span>长风破浪终有时，直挂云帆济沧海</span><svg class="quote-art" viewBox="0 0 55 25" aria-hidden="true"><path d="M1 21h53M5 21V10l9-5 9 5v11M9 21v-8h10v8M24 21V13h10v8m3 0h13"/></svg></p>
+<div class="grid">
+<section class="sub"><div class="subheader"><span>我的订阅</span><span class="badge">👑 进阶版</span></div><h2>北方工业大学</h2><a class="chance" href="#chance" data-preview="测测你的上岸率">测测你的上岸率 <span aria-hidden="true">→</span></a><div class="scores"><span>政治80分</span><span>英语一80分</span><span>业务课一120分</span><span>业务课二120分</span></div><p class="benefits">AI 全题型批改 · 画图题批改</p><div class="quota">训练 500/500 · 整卷 30/30<br>AI 100%<p>有效期至 2027-01-01</p></div></section>
+<div class="right"><section class="card stats" aria-label="备考进度"><div><span>考研倒计时</span><strong>21</strong><small>天</small></div><div><span>坚持天数</span><strong>7</strong><small>天</small></div></section>
+<button class="card practice" data-preview="每日一练"><strong>每日一练</strong><span>今日练习正确10/10，正确率100%</span><b>查看练习 ›</b></button></div>
+</div>
+<section class="card quick" aria-label="快捷入口">
+<button data-preview="错题"><i><svg class="icon"><use href="#error"/></svg></i>错题</button>
+<button data-preview="收藏"><i><svg class="icon"><use href="#star"/></svg></i>收藏</button>
+<button data-preview="AI学长"><i><svg class="icon"><use href="#ai"/></svg></i>AI学长</button>
+<button data-preview="公众号"><i><svg class="icon"><use href="#chat"/></svg></i>公众号</button>
+</section>
+<section class="schools"><h2>全部院校 <span>共 9 所</span></h2><article class="card school"><header class="school-head"><span class="school-mark" aria-hidden="true">天</span><h3>天津大学</h3><span class="hot">🔥 热门</span><button class="school-primary school-ai" data-preview="天津大学 AI 智能体">✦ AI 智能体</button></header><p class="school-description">建筑史 / 理论强校</p><ul class="school-tags"><li>建筑史</li><li>真题判卷</li><li>快题</li></ul><div class="school-stats"><div><span aria-hidden="true">✏️</span><strong>1495</strong><span>题库</span></div><div><span aria-hidden="true">🗓️</span><span>2010-2025</span></div></div><div class="school-actions"><button class="school-primary" data-preview="天津大学院校空间">↗ 进入院校空间</button><button class="school-secondary" data-preview="天津大学院校详情">查看院校详情 ›</button></div></article></section>
+</main>
+
+</div>
+<dialog aria-labelledby="preview-title"><h2 id="preview-title"></h2><p>当前为首页原型，此处展示入口反馈。</p><form method="dialog"><button>返回首页</button></form></dialog>
+<script>
+const courses = [
+  ['建筑快题强化课', '审题、构思到图面表达'],
+  ['建筑史专题课', '按朝代梳理考点与典型建筑'],
+  ['历年真题精讲', '按题型练习答题思路']
+];
+const dots = [...document.querySelectorAll('.dots button')];
+let current = 0;
+function showCourse(index) {
+  current = (index + courses.length) % courses.length;
+  const [title, description] = courses[current];
+  document.querySelector('#course').textContent = title;
+  document.querySelector('#description').textContent = description;
+  dots.forEach((dot, position) => dot.setAttribute('aria-current', String(position === current)));
+}
+dots.forEach((dot, index) => dot.addEventListener('click', () => showCourse(index)));
+const hero = document.querySelector('.hero');
+let startX;
+hero.addEventListener('pointerdown', event => {
+  if (event.target.closest('button')) return;
+  startX = event.clientX;
+  hero.setPointerCapture(event.pointerId);
+});
+hero.addEventListener('pointercancel', () => { startX = undefined; });
+hero.addEventListener('pointerup', event => {
+  if (startX === undefined) return;
+  const distance = event.clientX - startX;
+  if (Math.abs(distance) > 30) showCourse(current + (distance < 0 ? 1 : -1));
+  startX = undefined;
+});
+const dialog = document.querySelector('dialog');
+function preview(title) {
+  document.querySelector('#preview-title').textContent = title;
+  dialog.showModal();
+}
+document.querySelectorAll('[data-preview]').forEach(element => {
+  element.addEventListener('click', event => {
+    event.preventDefault();
+    preview(element.dataset.preview);
+  });
+});
+document.querySelector('.search').addEventListener('submit', event => {
+  event.preventDefault();
+  const query = event.currentTarget.querySelector('input').value.trim();
+  if (query) preview('搜索「' + query + '」');
+});
+document.querySelector('.nav .active').addEventListener('click', () => window.scrollTo(0, 0));
+</script>
+<style>.project-tabs{position:fixed;z-index:9;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,414px);height:64px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:#fffaf5;border-top:1px solid #efe2d6;color:#756459}.project-tabs a,.project-tabs button{display:grid;justify-items:center;gap:2px;text-decoration:none;font:inherit;font-size:12px;color:inherit;border:0;background:none;padding:4px}.project-tabs span{font-size:18px;min-width:34px;border-radius:12px}.project-tabs [aria-current]{color:#a34a32;font-weight:700}.project-tabs [aria-current] span{background:#f2daca}.project-tabs+.tab-preview button{cursor:pointer}body{padding-bottom:64px}.nav[aria-label="答题工具"]{bottom:64px;z-index:8}</style><nav class="project-tabs" aria-label="主导航"><a href="建筑考研-首页原型.html" aria-current="page"><span aria-hidden="true">▥</span>院校</a><a href="天津大学-训练中心原型.html"><span aria-hidden="true">◎</span>学习</a><button type="button" data-tab-preview="错题"><span aria-hidden="true">⊠</span>错题</button><button type="button" data-tab-preview="我的"><span aria-hidden="true">♙</span>我的</button></nav><dialog class="tab-preview"><form method="dialog"><p></p><button>关闭</button></form></dialog><script>document.querySelectorAll("[data-tab-preview]").forEach(button => button.onclick = () => { const modal = document.querySelector(".tab-preview"); modal.querySelector("p").textContent = button.dataset.tabPreview + "入口预览"; modal.showModal(); });</script></html>
+
+
